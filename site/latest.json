@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
   "status": "SUCCESS",
-  "generated_at": "2026-11-30T14:50:57+08:00",
+  "generated_at": "2026-11-30T15:05:43+08:00",
   "phase": {
-    "code": "TAIL",
-    "label": "尾盘窗口",
-    "ordinary_open": true,
-    "hot_open": true
+    "code": "CLOSED",
+    "label": "收盘复盘",
+    "ordinary_open": false,
+    "hot_open": false
   },
   "strategy": {
     "id": "a-share-tail-hot-v2",
@@ -26,124 +26,104 @@
   },
   "market": {
     "regime": "RISK_ON",
-    "environment_score": 2.052,
-    "breadth": 0.8426,
-    "advancers": 2510,
-    "decliners": 469,
-    "flat": 75,
+    "environment_score": 2.067,
+    "breadth": 0.8502,
+    "advancers": 2094,
+    "decliners": 369,
+    "flat": 68,
     "median_pct": 2.0,
-    "limit_up_count": 196,
+    "limit_up_count": 153,
     "limit_down_count": 0,
-    "market_amount": 1180535693293.6082,
-    "market_time": "2026-11-30T14:51:36+08:00",
+    "market_amount": 1061640753172.1074,
+    "market_time": "2026-11-30T15:05:50+08:00",
     "sector_coverage": 1.0,
     "continuity_available": true,
-    "strong_sector_count": 47
+    "strong_sector_count": 41
   },
   "indices": [
     {
       "code": "000001.SH",
       "name": "上证指数",
-      "price": 3667.24,
-      "change_pct": 1.68,
-      "market_time": "2026-11-30T14:50:54+08:00",
+      "price": 3674.49,
+      "change_pct": 1.89,
+      "market_time": "2026-11-30T15:05:00+08:00",
       "data_source": "腾讯财经指数行情",
-      "received_at": "2026-11-30T14:50:58+08:00",
-      "source_latency_seconds": 4.299,
+      "received_at": "2026-11-30T15:05:44+08:00",
+      "source_latency_seconds": 44.668,
       "timestamp_source": "provider"
     },
     {
       "code": "399001.SZ",
       "name": "深证成指",
-      "price": 11153.01,
-      "change_pct": 3.13,
-      "market_time": "2026-11-30T14:50:54+08:00",
+      "price": 11153.74,
+      "change_pct": 3.14,
+      "market_time": "2026-11-30T15:05:03+08:00",
       "data_source": "腾讯财经指数行情",
-      "received_at": "2026-11-30T14:50:58+08:00",
-      "source_latency_seconds": 4.299,
+      "received_at": "2026-11-30T15:05:44+08:00",
+      "source_latency_seconds": 41.668,
       "timestamp_source": "provider"
     },
     {
       "code": "000300.SH",
       "name": "沪深300",
-      "price": 4114.23,
+      "price": 4114.32,
       "change_pct": 1.26,
-      "market_time": "2026-11-30T14:50:54+08:00",
+      "market_time": "2026-11-30T15:05:00+08:00",
       "data_source": "腾讯财经指数行情",
-      "received_at": "2026-11-30T14:50:58+08:00",
-      "source_latency_seconds": 4.299,
+      "received_at": "2026-11-30T15:05:44+08:00",
+      "source_latency_seconds": 44.668,
       "timestamp_source": "provider"
     }
   ],
   "sectors": [
     {
       "sector": "半导体",
-      "members": 33,
-      "median_pct": 8.68,
-      "breadth": 0.9696969696969697,
-      "amount": 80317084203.15,
-      "limit_up_count": 12,
-      "relative_strength": 6.68,
+      "members": 24,
+      "median_pct": 9.105,
+      "breadth": 0.9583333333333334,
+      "amount": 66627633080.05,
+      "limit_up_count": 10,
+      "relative_strength": 7.105,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
-      "snapshot_streak": 17,
+      "snapshot_streak": 18,
       "strong_trade_days": 2,
       "confirmed_intraday": true,
       "confirmed_swing": true,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 8.82,
-      "amount_percentile": 0.9916666666666667
+      "previous_median_pct": 8.68,
+      "amount_percentile": 0.9911504424778761
     },
     {
       "sector": "通信设备",
-      "members": 35,
-      "median_pct": 7.16,
+      "members": 27,
+      "median_pct": 7.27,
       "breadth": 1.0,
-      "amount": 50574619981.59999,
-      "limit_up_count": 12,
-      "relative_strength": 5.16,
+      "amount": 29750709824.559998,
+      "limit_up_count": 7,
+      "relative_strength": 5.27,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
-      "snapshot_streak": 17,
+      "snapshot_streak": 18,
       "strong_trade_days": 2,
       "confirmed_intraday": true,
       "confirmed_swing": true,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.88,
-      "amount_percentile": 0.975
+      "previous_median_pct": 7.16,
+      "amount_percentile": 0.9557522123893806
     },
     {
       "sector": "元件",
-      "members": 36,
-      "median_pct": 6.57,
-      "breadth": 0.9722222222222222,
-      "amount": 89531134879.91,
+      "members": 33,
+      "median_pct": 7.0,
+      "breadth": 0.9696969696969697,
+      "amount": 87440932891.72002,
       "limit_up_count": 7,
-      "relative_strength": 4.57,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 15,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.465,
-      "amount_percentile": 1.0
-    },
-    {
-      "sector": "电子化学品Ⅱ",
-      "members": 8,
-      "median_pct": 6.3149999999999995,
-      "breadth": 0.875,
-      "amount": 7543337389.76,
-      "limit_up_count": 2,
-      "relative_strength": 4.3149999999999995,
+      "relative_strength": 5.0,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
@@ -153,57 +133,97 @@
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.765000000000001,
-      "amount_percentile": 0.6333333333333333
+      "previous_median_pct": 6.57,
+      "amount_percentile": 1.0
     },
     {
-      "sector": "照明设备Ⅱ",
-      "members": 10,
-      "median_pct": 6.085,
-      "breadth": 0.8,
-      "amount": 2660712216.23,
+      "sector": "电子化学品Ⅱ",
+      "members": 8,
+      "median_pct": 6.285,
+      "breadth": 0.875,
+      "amount": 7959269922.99,
       "limit_up_count": 2,
-      "relative_strength": 4.085,
+      "relative_strength": 4.285,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
-      "snapshot_streak": 15,
+      "snapshot_streak": 17,
       "strong_trade_days": 1,
       "confirmed_intraday": true,
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.605,
-      "amount_percentile": 0.26666666666666666
+      "previous_median_pct": 6.3149999999999995,
+      "amount_percentile": 0.6460176991150443
     },
     {
       "sector": "自动化设备",
-      "members": 23,
-      "median_pct": 5.96,
+      "members": 15,
+      "median_pct": 5.67,
       "breadth": 1.0,
-      "amount": 18131667716.72,
-      "limit_up_count": 8,
-      "relative_strength": 3.96,
+      "amount": 13128309616.44,
+      "limit_up_count": 5,
+      "relative_strength": 3.67,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
-      "snapshot_streak": 17,
+      "snapshot_streak": 18,
       "strong_trade_days": 2,
       "confirmed_intraday": true,
       "confirmed_swing": true,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.06,
-      "amount_percentile": 0.8583333333333333
+      "previous_median_pct": 5.96,
+      "amount_percentile": 0.8495575221238938
     },
     {
-      "sector": "数字媒体",
-      "members": 7,
-      "median_pct": 5.83,
+      "sector": "影视院线",
+      "members": 9,
+      "median_pct": 5.32,
       "breadth": 1.0,
-      "amount": 5257751884.990001,
-      "limit_up_count": 0,
-      "relative_strength": 3.83,
+      "amount": 5589642588.44,
+      "limit_up_count": 2,
+      "relative_strength": 3.3200000000000003,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 16,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 5.135,
+      "amount_percentile": 0.5398230088495575
+    },
+    {
+      "sector": "其他电子Ⅱ",
+      "members": 14,
+      "median_pct": 5.244999999999999,
+      "breadth": 1.0,
+      "amount": 4764511636.7699995,
+      "limit_up_count": 2,
+      "relative_strength": 3.244999999999999,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 18,
+      "strong_trade_days": 2,
+      "confirmed_intraday": true,
+      "confirmed_swing": true,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 5.165,
+      "amount_percentile": 0.49557522123893805
+    },
+    {
+      "sector": "小金属",
+      "members": 17,
+      "median_pct": 4.66,
+      "breadth": 0.9411764705882353,
+      "amount": 20173387047.16,
+      "limit_up_count": 2,
+      "relative_strength": 2.66,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
@@ -213,117 +233,17 @@
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 6.17,
-      "amount_percentile": 0.525
-    },
-    {
-      "sector": "其他电子Ⅱ",
-      "members": 14,
-      "median_pct": 5.165,
-      "breadth": 1.0,
-      "amount": 4616424286.03,
-      "limit_up_count": 2,
-      "relative_strength": 3.165,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 17,
-      "strong_trade_days": 2,
-      "confirmed_intraday": true,
-      "confirmed_swing": true,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.92,
-      "amount_percentile": 0.44166666666666665
-    },
-    {
-      "sector": "影视院线",
-      "members": 10,
-      "median_pct": 5.135,
-      "breadth": 1.0,
-      "amount": 5561910794.68,
-      "limit_up_count": 2,
-      "relative_strength": 3.135,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 15,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.955,
-      "amount_percentile": 0.5416666666666666
-    },
-    {
-      "sector": "计算机设备",
-      "members": 27,
-      "median_pct": 4.7,
-      "breadth": 0.9629629629629629,
-      "amount": 18825249102.35,
-      "limit_up_count": 7,
-      "relative_strength": 2.7,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 17,
-      "strong_trade_days": 2,
-      "confirmed_intraday": true,
-      "confirmed_swing": true,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.74,
-      "amount_percentile": 0.8666666666666667
-    },
-    {
-      "sector": "电机Ⅱ",
-      "members": 19,
-      "median_pct": 4.69,
-      "breadth": 1.0,
-      "amount": 5224958287.910001,
-      "limit_up_count": 4,
-      "relative_strength": 2.6900000000000004,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 15,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.5,
-      "amount_percentile": 0.5166666666666667
+      "previous_median_pct": 4.22,
+      "amount_percentile": 0.8938053097345132
     },
     {
       "sector": "通用设备",
-      "members": 86,
-      "median_pct": 4.6,
-      "breadth": 0.9883720930232558,
-      "amount": 34728460117.36001,
-      "limit_up_count": 15,
-      "relative_strength": 2.5999999999999996,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 15,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.5600000000000005,
-      "amount_percentile": 0.95
-    },
-    {
-      "sector": "保险Ⅱ",
-      "members": 5,
-      "median_pct": 4.35,
-      "breadth": 1.0,
-      "amount": 11635336679.0,
-      "limit_up_count": 0,
-      "relative_strength": 2.3499999999999996,
+      "members": 72,
+      "median_pct": 4.625,
+      "breadth": 0.9861111111111112,
+      "amount": 29572871135.66,
+      "limit_up_count": 13,
+      "relative_strength": 2.625,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
@@ -333,57 +253,197 @@
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.08,
-      "amount_percentile": 0.775
+      "previous_median_pct": 4.6,
+      "amount_percentile": 0.9469026548672567
     },
     {
-      "sector": "非金属材料Ⅱ",
+      "sector": "计算机设备",
+      "members": 22,
+      "median_pct": 4.295,
+      "breadth": 0.9545454545454546,
+      "amount": 17818637129.879997,
+      "limit_up_count": 5,
+      "relative_strength": 2.295,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 18,
+      "strong_trade_days": 2,
+      "confirmed_intraday": true,
+      "confirmed_swing": true,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 4.7,
+      "amount_percentile": 0.8584070796460177
+    },
+    {
+      "sector": "保险Ⅱ",
       "members": 5,
-      "median_pct": 4.28,
+      "median_pct": 4.26,
       "breadth": 1.0,
-      "amount": 788739037.88,
+      "amount": 12444749607.0,
       "limit_up_count": 0,
-      "relative_strength": 2.2800000000000002,
+      "relative_strength": 2.26,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
-      "snapshot_streak": 2,
+      "snapshot_streak": 17,
       "strong_trade_days": 1,
       "confirmed_intraday": true,
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 3.6,
-      "amount_percentile": 0.05
-    },
-    {
-      "sector": "小金属",
-      "members": 23,
-      "median_pct": 4.22,
-      "breadth": 0.9565217391304348,
-      "amount": 22108089363.399998,
-      "limit_up_count": 1,
-      "relative_strength": 2.2199999999999998,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 9,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.09,
-      "amount_percentile": 0.9
+      "previous_median_pct": 4.35,
+      "amount_percentile": 0.8230088495575221
     },
     {
       "sector": "金属新材料",
-      "members": 13,
-      "median_pct": 4.11,
+      "members": 12,
+      "median_pct": 4.1850000000000005,
       "breadth": 1.0,
-      "amount": 3569707059.8300004,
+      "amount": 3443800034.9300003,
       "limit_up_count": 2,
-      "relative_strength": 2.1100000000000003,
+      "relative_strength": 2.1850000000000005,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 13,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 4.11,
+      "amount_percentile": 0.35398230088495575
+    },
+    {
+      "sector": "IT服务Ⅱ",
+      "members": 40,
+      "median_pct": 3.915,
+      "breadth": 0.975,
+      "amount": 19622635502.999996,
+      "limit_up_count": 8,
+      "relative_strength": 1.915,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 18,
+      "strong_trade_days": 2,
+      "confirmed_intraday": true,
+      "confirmed_swing": true,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 3.98,
+      "amount_percentile": 0.8849557522123894
+    },
+    {
+      "sector": "塑料",
+      "members": 28,
+      "median_pct": 3.8449999999999998,
+      "breadth": 1.0,
+      "amount": 12662447292.670002,
+      "limit_up_count": 1,
+      "relative_strength": 1.8449999999999998,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 16,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 3.755,
+      "amount_percentile": 0.8407079646017699
+    },
+    {
+      "sector": "电机Ⅱ",
+      "members": 16,
+      "median_pct": 3.795,
+      "breadth": 1.0,
+      "amount": 3988305827.86,
+      "limit_up_count": 2,
+      "relative_strength": 1.795,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 16,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 4.69,
+      "amount_percentile": 0.415929203539823
+    },
+    {
+      "sector": "电池",
+      "members": 25,
+      "median_pct": 3.79,
+      "breadth": 0.96,
+      "amount": 10940908967.82,
+      "limit_up_count": 0,
+      "relative_strength": 1.79,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 10,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 3.32,
+      "amount_percentile": 0.7876106194690266
+    },
+    {
+      "sector": "通信服务",
+      "members": 12,
+      "median_pct": 3.79,
+      "breadth": 0.75,
+      "amount": 10108367039.469997,
+      "limit_up_count": 2,
+      "relative_strength": 1.79,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 16,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 3.5250000000000004,
+      "amount_percentile": 0.7522123893805309
+    },
+    {
+      "sector": "黑色家电",
+      "members": 6,
+      "median_pct": 3.77,
+      "breadth": 1.0,
+      "amount": 5082373389.940001,
+      "limit_up_count": 1,
+      "relative_strength": 1.77,
+      "strong": true,
+      "continuity_available": true,
+      "previous_strong": true,
+      "snapshot_streak": 8,
+      "strong_trade_days": 1,
+      "confirmed_intraday": true,
+      "confirmed_swing": false,
+      "confirmed": true,
+      "last_trade_date": "2026-11-30",
+      "previous_median_pct": 3.875,
+      "amount_percentile": 0.5221238938053098
+    },
+    {
+      "sector": "消费电子",
+      "members": 29,
+      "median_pct": 3.76,
+      "breadth": 1.0,
+      "amount": 30711411935.000008,
+      "limit_up_count": 2,
+      "relative_strength": 1.7599999999999998,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
@@ -393,57 +453,17 @@
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 4.0,
-      "amount_percentile": 0.375
+      "previous_median_pct": 3.63,
+      "amount_percentile": 0.9646017699115044
     },
     {
-      "sector": "航天装备Ⅱ",
-      "members": 5,
-      "median_pct": 4.08,
-      "breadth": 1.0,
-      "amount": 4920431033.72,
-      "limit_up_count": 0,
-      "relative_strength": 2.08,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 7,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 3.85,
-      "amount_percentile": 0.48333333333333334
-    },
-    {
-      "sector": "IT服务Ⅱ",
-      "members": 47,
-      "median_pct": 3.98,
-      "breadth": 0.9787234042553191,
-      "amount": 22002943101.27,
-      "limit_up_count": 9,
-      "relative_strength": 1.98,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 17,
-      "strong_trade_days": 2,
-      "confirmed_intraday": true,
-      "confirmed_swing": true,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 3.7,
-      "amount_percentile": 0.8916666666666667
-    },
-    {
-      "sector": "家电零部件Ⅱ",
-      "members": 20,
-      "median_pct": 3.94,
-      "breadth": 0.95,
-      "amount": 8610211013.62,
-      "limit_up_count": 2,
-      "relative_strength": 1.94,
+      "sector": "照明设备Ⅱ",
+      "members": 8,
+      "median_pct": 3.75,
+      "breadth": 0.75,
+      "amount": 1623329737.23,
+      "limit_up_count": 1,
+      "relative_strength": 1.75,
       "strong": true,
       "continuity_available": true,
       "previous_strong": true,
@@ -453,28 +473,8 @@
       "confirmed_swing": false,
       "confirmed": true,
       "last_trade_date": "2026-11-30",
-      "previous_median_pct": 3.6799999999999997,
-      "amount_percentile": 0.6666666666666666
-    },
-    {
-      "sector": "黑色家电",
-      "members": 6,
-      "median_pct": 3.875,
-      "breadth": 1.0,
-      "amount": 4960214713.940001,
-      "limit_up_count": 1,
-      "relative_strength": 1.875,
-      "strong": true,
-      "continuity_available": true,
-      "previous_strong": true,
-      "snapshot_streak": 7,
-      "strong_trade_days": 1,
-      "confirmed_intraday": true,
-      "confirmed_swing": false,
-      "confirmed": true,
-      "last_trade_date": "2026-11-30",
-      "previous_median_pct": 3.08,
-      "amount_percentile": 0.49166666666666664
+      "previous_median_pct": 6.085,
+      "amount_percentile": 0.1504424778761062
     }
   ],
   "leader_board": {
@@ -483,28 +483,28 @@
       {
         "sector": "半导体",
         "sector_rank": 1,
-        "sector_strength": 182.08,
-        "relative_strength": 6.68,
-        "breadth": 0.9697,
-        "members": 33,
-        "limit_up_count": 12,
+        "sector_strength": 190.02,
+        "relative_strength": 7.11,
+        "breadth": 0.9583,
+        "members": 24,
+        "limit_up_count": 10,
         "confirmed": true,
         "leaders": [
           {
             "code": "603986",
             "name": "兆易创新",
             "role": "龙头",
-            "leader_score": 87,
-            "change_rank": 4,
+            "leader_score": 83,
+            "change_rank": 3,
             "amount_rank": 1,
-            "sector_members": 33,
+            "sector_members": 24,
             "change_pct": 10.0,
-            "amount": 14321961787.0,
-            "turnover_rate": 9.26,
-            "relative_strength": 1.32,
+            "amount": 14374376689.0,
+            "turnover_rate": 9.29,
+            "relative_strength": 0.89,
             "evidence": [
-              "板块内涨幅排名 4/33｜相对板块中位 +1.32个百分点",
-              "成交额排名 1/33｜换手 9.26%"
+              "板块内涨幅排名 3/24｜相对板块中位 +0.89个百分点",
+              "成交额排名 1/24｜换手 9.29%"
             ],
             "risks": [
               "接近涨停，追高风险"
@@ -513,16 +513,16 @@
         ],
         "message": "板块已连续确认，展示板块内相对强度与容量核心。",
         "quote_coverage": 1.0,
-        "change_span": 12.32
+        "change_span": 12.68
       },
       {
         "sector": "通信设备",
         "sector_rank": 2,
-        "sector_strength": 153.2,
-        "relative_strength": 5.16,
+        "sector_strength": 155.4,
+        "relative_strength": 5.27,
         "breadth": 1.0,
-        "members": 35,
-        "limit_up_count": 12,
+        "members": 27,
+        "limit_up_count": 7,
         "confirmed": true,
         "leaders": [
           {
@@ -531,35 +531,35 @@
             "role": "龙头",
             "leader_score": 97,
             "change_rank": 3,
-            "amount_rank": 4,
-            "sector_members": 35,
+            "amount_rank": 3,
+            "sector_members": 27,
             "change_pct": 10.01,
-            "amount": 2963332291.0,
-            "turnover_rate": 9.17,
-            "relative_strength": 2.85,
+            "amount": 2982807195.0,
+            "turnover_rate": 9.23,
+            "relative_strength": 2.74,
             "evidence": [
-              "板块内涨幅排名 3/35｜相对板块中位 +2.85个百分点",
-              "成交额排名 4/35｜换手 9.17%"
+              "板块内涨幅排名 3/27｜相对板块中位 +2.74个百分点",
+              "成交额排名 3/27｜换手 9.23%"
             ],
             "risks": [
               "接近涨停，追高风险"
             ]
           },
           {
-            "code": "600487",
-            "name": "亨通光电",
+            "code": "603083",
+            "name": "剑桥科技",
             "role": "容量核心",
-            "leader_score": 93,
+            "leader_score": 80,
             "change_rank": 10,
             "amount_rank": 1,
-            "sector_members": 35,
-            "change_pct": 9.99,
-            "amount": 8648096500.0,
-            "turnover_rate": 8.75,
-            "relative_strength": 2.83,
+            "sector_members": 27,
+            "change_pct": 8.88,
+            "amount": 5521321791.0,
+            "turnover_rate": 18.04,
+            "relative_strength": 1.61,
             "evidence": [
-              "板块内涨幅排名 10/35｜相对板块中位 +2.83个百分点",
-              "成交额排名 1/35｜换手 8.75%"
+              "板块内涨幅排名 10/27｜相对板块中位 +1.61个百分点",
+              "成交额排名 1/27｜换手 18.04%"
             ],
             "risks": [
               "接近涨停，追高风险"
@@ -568,15 +568,15 @@
         ],
         "message": "板块已连续确认，展示板块内相对强度与容量核心。",
         "quote_coverage": 1.0,
-        "change_span": 9.72
+        "change_span": 8.79
       },
       {
         "sector": "元件",
         "sector_rank": 3,
-        "sector_strength": 140.01,
-        "relative_strength": 4.57,
-        "breadth": 0.9722,
-        "members": 36,
+        "sector_strength": 148.48,
+        "relative_strength": 5.0,
+        "breadth": 0.9697,
+        "members": 33,
         "limit_up_count": 7,
         "confirmed": true,
         "leaders": [
@@ -587,14 +587,14 @@
             "leader_score": 97,
             "change_rank": 3,
             "amount_rank": 4,
-            "sector_members": 36,
+            "sector_members": 33,
             "change_pct": 10.0,
-            "amount": 5201516481.36,
-            "turnover_rate": 3.26,
-            "relative_strength": 3.43,
+            "amount": 5216217583.56,
+            "turnover_rate": 3.27,
+            "relative_strength": 3.0,
             "evidence": [
-              "板块内涨幅排名 3/36｜相对板块中位 +3.43个百分点",
-              "成交额排名 4/36｜换手 3.26%"
+              "板块内涨幅排名 3/33｜相对板块中位 +3.00个百分点",
+              "成交额排名 4/33｜换手 3.27%"
             ],
             "risks": [
               "接近涨停，追高风险"
@@ -607,14 +607,14 @@
             "leader_score": 96,
             "change_rank": 2,
             "amount_rank": 1,
-            "sector_members": 36,
+            "sector_members": 33,
             "change_pct": 10.0,
-            "amount": 15289114836.98,
-            "turnover_rate": 13.05,
-            "relative_strength": 3.43,
+            "amount": 15377769012.98,
+            "turnover_rate": 13.12,
+            "relative_strength": 3.0,
             "evidence": [
-              "板块内涨幅排名 2/36｜相对板块中位 +3.43个百分点",
-              "成交额排名 1/36｜换手 13.05%"
+              "板块内涨幅排名 2/33｜相对板块中位 +3.00个百分点",
+              "成交额排名 1/33｜换手 13.12%"
             ],
             "risks": [
               "接近涨停，追高风险"
@@ -623,13 +623,13 @@
         ],
         "message": "板块已连续确认，展示板块内相对强度与容量核心。",
         "quote_coverage": 1.0,
-        "change_span": 10.2
+        "change_span": 12.32
       },
       {
         "sector": "电子化学品Ⅱ",
         "sector_rank": 4,
-        "sector_strength": 130.05,
-        "relative_strength": 4.31,
+        "sector_strength": 129.45,
+        "relative_strength": 4.29,
         "breadth": 0.875,
         "members": 8,
         "limit_up_count": 2,
@@ -644,12 +644,12 @@
             "amount_rank": 2,
             "sector_members": 8,
             "change_pct": 10.01,
-            "amount": 1577727767.0,
-            "turnover_rate": 8.2,
-            "relative_strength": 3.7,
+            "amount": 1583425928.0,
+            "turnover_rate": 8.23,
+            "relative_strength": 3.72,
             "evidence": [
-              "板块内涨幅排名 1/8｜相对板块中位 +3.70个百分点",
-              "成交额排名 2/8｜换手 8.20%"
+              "板块内涨幅排名 1/8｜相对板块中位 +3.72个百分点",
+              "成交额排名 2/8｜换手 8.23%"
             ],
             "risks": [
               "接近涨停，追高风险"
@@ -659,77 +659,59 @@
             "code": "603078",
             "name": "江化微",
             "role": "容量核心",
-            "leader_score": 38,
+            "leader_score": 47,
             "change_rank": 6,
             "amount_rank": 1,
             "sector_members": 8,
-            "change_pct": 4.19,
-            "amount": 1781862793.0,
-            "turnover_rate": 15.32,
-            "relative_strength": -2.12,
+            "change_pct": 5.23,
+            "amount": 1959163509.0,
+            "turnover_rate": 16.84,
+            "relative_strength": -1.05,
             "evidence": [
-              "板块内涨幅排名 6/8｜相对板块中位 -2.12个百分点",
-              "成交额排名 1/8｜换手 15.32%"
+              "板块内涨幅排名 6/8｜相对板块中位 -1.05个百分点",
+              "成交额排名 1/8｜换手 16.84%"
             ],
             "risks": []
           }
         ],
         "message": "板块已连续确认，展示板块内相对强度与容量核心。",
         "quote_coverage": 1.0,
-        "change_span": 10.12
+        "change_span": 10.45
       },
       {
-        "sector": "照明设备Ⅱ",
+        "sector": "自动化设备",
         "sector_rank": 5,
-        "sector_strength": 121.7,
-        "relative_strength": 4.08,
-        "breadth": 0.8,
-        "members": 10,
-        "limit_up_count": 2,
+        "sector_strength": 123.4,
+        "relative_strength": 3.67,
+        "breadth": 1.0,
+        "members": 15,
+        "limit_up_count": 5,
         "confirmed": true,
         "leaders": [
           {
-            "code": "002723",
-            "name": "小崧股份",
+            "code": "000988",
+            "name": "华工科技",
             "role": "龙头",
-            "leader_score": 87,
-            "change_rank": 1,
-            "amount_rank": 7,
-            "sector_members": 10,
-            "change_pct": 10.04,
-            "amount": 67704374.8,
-            "turnover_rate": 3.55,
-            "relative_strength": 3.95,
+            "leader_score": 98,
+            "change_rank": 2,
+            "amount_rank": 1,
+            "sector_members": 15,
+            "change_pct": 10.0,
+            "amount": 5503250667.88,
+            "turnover_rate": 7.86,
+            "relative_strength": 4.33,
             "evidence": [
-              "板块内涨幅排名 1/10｜相对板块中位 +3.95个百分点",
-              "成交额排名 7/10｜换手 3.55%"
+              "板块内涨幅排名 2/15｜相对板块中位 +4.33个百分点",
+              "成交额排名 1/15｜换手 7.86%"
             ],
             "risks": [
               "接近涨停，追高风险"
             ]
-          },
-          {
-            "code": "600261",
-            "name": "阳光照明",
-            "role": "容量核心",
-            "leader_score": 66,
-            "change_rank": 5,
-            "amount_rank": 1,
-            "sector_members": 10,
-            "change_pct": 6.35,
-            "amount": 999590351.0,
-            "turnover_rate": 18.22,
-            "relative_strength": 0.26,
-            "evidence": [
-              "板块内涨幅排名 5/10｜相对板块中位 +0.26个百分点",
-              "成交额排名 1/10｜换手 18.22%"
-            ],
-            "risks": []
           }
         ],
         "message": "板块已连续确认，展示板块内相对强度与容量核心。",
         "quote_coverage": 1.0,
-        "change_span": 12.92
+        "change_span": 6.76
       }
     ],
     "require_confirmed": true,
@@ -738,15 +720,15 @@
   "channels": {
     "ordinary": {
       "name": "普通隔夜",
-      "open": true,
+      "open": false,
       "qualified_count": 0,
-      "message": "等待个股条件共振"
+      "message": "仅在尾盘窗口执行"
     },
     "hot": {
       "name": "热点波段",
-      "open": true,
+      "open": false,
       "qualified_count": 0,
-      "message": "仅评估连续强板块中的核心"
+      "message": "当前不在盘中执行窗口"
     }
   },
   "rankings": [
@@ -754,20 +736,20 @@
       "code": "002185",
       "name": "华天科技",
       "sector": "半导体",
-      "price": 14.94,
-      "change_pct": 7.56,
-      "amount": 4573820947.1,
-      "turnover_rate": 9.5,
-      "market_time": "2026-11-30T14:51:33+08:00",
+      "price": 14.91,
+      "change_pct": 7.34,
+      "amount": 4808745214.19,
+      "turnover_rate": 9.98,
+      "market_time": "2026-11-30T15:05:45+08:00",
       "data_provenance": {
         "quote_source": "东方财富沪深A股行情",
-        "quote_received_at": "2026-11-30T14:52:14+08:00",
-        "quote_provider_time": "2026-11-30T14:51:33+08:00",
+        "quote_received_at": "2026-11-30T15:05:58+08:00",
+        "quote_provider_time": "2026-11-30T15:05:45+08:00",
         "quote_timestamp_source": "provider",
-        "quote_latency_seconds": 41.34,
+        "quote_latency_seconds": 13.4,
         "daily_source": "原日K回退",
         "minute_source": "原分钟K回退",
-        "detail_received_at": "2026-11-30T14:52:36+08:00",
+        "detail_received_at": "2026-11-30T15:06:33+08:00",
         "daily_provider_time": null,
         "minute_provider_time": null,
         "daily_latency_seconds": null,
@@ -814,9 +796,9 @@
           "max": 20,
           "state": "通过",
           "evidence": [
-            "板块中位涨幅 +8.68%｜相对全市场 +6.68pct",
-            "上涨占比 97%｜涨停 12｜样本 33",
-            "盘中连续 17 个节点｜跨日强势 2 个交易日"
+            "板块中位涨幅 +9.11%｜相对全市场 +7.11pct",
+            "上涨占比 96%｜涨停 10｜样本 24",
+            "盘中连续 18 个节点｜跨日强势 2 个交易日"
           ]
         },
         {
@@ -900,7 +882,7 @@
             "日K或分钟线使用回退来源"
           ],
           "fallback": true,
-          "max_latency_seconds": 41.34,
+          "max_latency_seconds": 13.4,
           "alignment_seconds": null
         },
         "source_weight": 0.3
@@ -958,8 +940,8 @@
         "hold_above": 0.0,
         "breakout_reference": 0.0,
         "breakout": 0.01,
-        "no_chase_above": 15.24,
-        "invalid_below": 14.78
+        "no_chase_above": 15.21,
+        "invalid_below": 14.75
       },
       "execution_data": {
         "ready": false,
@@ -978,7 +960,7 @@
         "quality_label": "数据不足",
         "overall_label": "估值合理或指标分化",
         "metrics": {
-          "pe": 36.5,
+          "pe": 36.43,
           "pe_ttm": null,
           "expected_pe": null,
           "pb": 2.47,
@@ -1006,7 +988,7 @@
         "report_period": null,
         "notice_date": null,
         "notice_age_days": null,
-        "valuation_asof": "2026-11-30T14:51:33+08:00",
+        "valuation_asof": "2026-11-30T15:05:45+08:00",
         "source": "东方财富沪深A股行情",
         "source_url": null,
         "message": "已取得部分估值字段，经营质量仍需财务披露数据补充",
@@ -1047,30 +1029,30 @@
       "in_candidate_pool": false
     },
     {
-      "code": "600522",
-      "name": "中天科技",
+      "code": "603118",
+      "name": "共进股份",
       "sector": "通信设备",
-      "price": 24.58,
-      "change_pct": 7.1,
-      "amount": 5629175150.0,
-      "turnover_rate": 6.94,
-      "market_time": "2026-11-30T14:51:19+08:00",
+      "price": 14.68,
+      "change_pct": 1.66,
+      "amount": 1862244476.0,
+      "turnover_rate": 16.36,
+      "market_time": "2026-11-30T15:05:47+08:00",
       "data_provenance": {
         "quote_source": "东方财富沪深A股行情",
-        "quote_received_at": "2026-11-30T14:52:14+08:00",
-        "quote_provider_time": "2026-11-30T14:51:19+08:00",
+        "quote_received_at": "2026-11-30T15:05:58+08:00",
+        "quote_provider_time": "2026-11-30T15:05:47+08:00",
         "quote_timestamp_source": "provider",
-        "quote_latency_seconds": 55.34,
+        "quote_latency_seconds": 11.4,
         "daily_source": "原日K回退",
         "minute_source": "原分钟K回退",
-        "detail_received_at": "2026-11-30T14:52:36+08:00",
+        "detail_received_at": "2026-11-30T15:06:33+08:00",
         "daily_provider_time": null,
         "minute_provider_time": null,
         "daily_latency_seconds": null,
         "minute_latency_seconds": null,
         "fallback": true
       },
-      "score": 33,
+      "score": 34,
       "level": "排除",
       "modules": [
         {
@@ -1110,19 +1092,19 @@
           "max": 20,
           "state": "通过",
           "evidence": [
-            "板块中位涨幅 +7.16%｜相对全市场 +5.16pct",
-            "上涨占比 100%｜涨停 12｜样本 35",
-            "盘中连续 17 个节点｜跨日强势 2 个交易日"
+            "板块中位涨幅 +7.27%｜相对全市场 +5.27pct",
+            "上涨占比 100%｜涨停 7｜样本 27",
+            "盘中连续 18 个节点｜跨日强势 2 个交易日"
           ]
         },
         {
           "key": "E",
           "label": "公告催化",
-          "score": 5,
+          "score": 6,
           "max": 10,
-          "state": "数据不足",
+          "state": "通过",
           "evidence": [
-            "近10日未检索到可作为催化的正式公告"
+            "正式公告：关于以集中竞价方式回购股份方案的公告"
           ]
         },
         {
@@ -1196,7 +1178,7 @@
             "日K或分钟线使用回退来源"
           ],
           "fallback": true,
-          "max_latency_seconds": 55.34,
+          "max_latency_seconds": 11.4,
           "alignment_seconds": null
         },
         "source_weight": 0.3
@@ -1254,8 +1236,8 @@
         "hold_above": 0.0,
         "breakout_reference": 0.0,
         "breakout": 0.01,
-        "no_chase_above": 25.07,
-        "invalid_below": 24.32
+        "no_chase_above": 14.97,
+        "invalid_below": 14.52
       },
       "execution_data": {
         "ready": false,
@@ -1274,10 +1256,10 @@
         "quality_label": "数据不足",
         "overall_label": "估值合理或指标分化",
         "metrics": {
-          "pe": 15.72,
+          "pe": 77.06,
           "pe_ttm": null,
           "expected_pe": null,
-          "pb": 2.09,
+          "pb": 2.31,
           "ev_ebitda": null,
           "fcf_yield": null,
           "dividend_yield": null,
@@ -1302,7 +1284,7 @@
         "report_period": null,
         "notice_date": null,
         "notice_age_days": null,
-        "valuation_asof": "2026-11-30T14:51:19+08:00",
+        "valuation_asof": "2026-11-30T15:05:47+08:00",
         "source": "东方财富沪深A股行情",
         "source_url": null,
         "message": "已取得部分估值字段，经营质量仍需财务披露数据补充",
@@ -1318,7 +1300,26 @@
         "limit_up_history_60d": null,
         "breakout": null
       },
-      "announcements": [],
+      "announcements": [
+        {
+          "title": "关于以集中竞价方式回购股份方案的公告",
+          "published_at": "2026-11-27T00:00+08:00",
+          "source": "巨潮资讯正式公告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225690153.PDF"
+        },
+        {
+          "title": "第五届董事会第二十九次会议决议公告",
+          "published_at": "2026-11-27T00:00+08:00",
+          "source": "巨潮资讯正式公告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-27/1225690145.PDF"
+        },
+        {
+          "title": "关于股份回购实施结果暨股份变动的公告",
+          "published_at": "2026-11-24T00:00+08:00",
+          "source": "巨潮资讯正式公告",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225684758.PDF"
+        }
+      ],
       "rank": 2,
       "in_score_pool": false,
       "in_candidate_pool": false
@@ -1327,20 +1328,20 @@
       "code": "603083",
       "name": "剑桥科技",
       "sector": "通信设备",
-      "price": 114.67,
-      "change_pct": 8.56,
-      "amount": 5370654770.0,
-      "turnover_rate": 17.57,
-      "market_time": "2026-11-30T14:51:16+08:00",
+      "price": 115.01,
+      "change_pct": 8.88,
+      "amount": 5521321791.0,
+      "turnover_rate": 18.04,
+      "market_time": "2026-11-30T15:05:48+08:00",
       "data_provenance": {
         "quote_source": "东方财富沪深A股行情",
-        "quote_received_at": "2026-11-30T14:52:14+08:00",
-        "quote_provider_time": "2026-11-30T14:51:16+08:00",
+        "quote_received_at": "2026-11-30T15:05:58+08:00",
+        "quote_provider_time": "2026-11-30T15:05:48+08:00",
         "quote_timestamp_source": "provider",
-        "quote_latency_seconds": 58.34,
+        "quote_latency_seconds": 10.4,
         "daily_source": "原日K回退",
         "minute_source": "原分钟K回退",
-        "detail_received_at": "2026-11-30T14:52:36+08:00",
+        "detail_received_at": "2026-11-30T15:06:33+08:00",
         "daily_provider_time": null,
         "minute_provider_time": null,
         "daily_latency_seconds": null,
@@ -1387,9 +1388,9 @@
           "max": 20,
           "state": "通过",
           "evidence": [
-            "板块中位涨幅 +7.16%｜相对全市场 +5.16pct",
-            "上涨占比 100%｜涨停 12｜样本 35",
-            "盘中连续 17 个节点｜跨日强势 2 个交易日"
+            "板块中位涨幅 +7.27%｜相对全市场 +5.27pct",
+            "上涨占比 100%｜涨停 7｜样本 27",
+            "盘中连续 18 个节点｜跨日强势 2 个交易日"
           ]
         },
         {
@@ -1473,7 +1474,7 @@
             "日K或分钟线使用回退来源"
           ],
           "fallback": true,
-          "max_latency_seconds": 58.34,
+          "max_latency_seconds": 10.4,
           "alignment_seconds": null
         },
         "source_weight": 0.3
@@ -1532,7 +1533,7 @@
         "breakout_reference": 0.0,
         "breakout": 0.01,
         "no_chase_above": 116.17,
-        "invalid_below": 113.51
+        "invalid_below": 113.85
       },
       "execution_data": {
         "ready": false,
@@ -1551,10 +1552,10 @@
         "quality_label": "数据不足",
         "overall_label": "相对高估",
         "metrics": {
-          "pe": 43.72,
+          "pe": 43.85,
           "pe_ttm": null,
           "expected_pe": null,
-          "pb": 4.54,
+          "pb": 4.55,
           "ev_ebitda": null,
           "fcf_yield": null,
           "dividend_yield": null,
@@ -1579,7 +1580,7 @@
         "report_period": null,
         "notice_date": null,
         "notice_age_days": null,
-        "valuation_asof": "2026-11-30T14:51:16+08:00",
+        "valuation_asof": "2026-11-30T15:05:48+08:00",
         "source": "东方财富沪深A股行情",
         "source_url": null,
         "message": "已取得部分估值字段，经营质量仍需财务披露数据补充",
@@ -1604,20 +1605,20 @@
       "code": "000938",
       "name": "紫光股份",
       "sector": "IT服务Ⅱ",
-      "price": 25.72,
-      "change_pct": 9.12,
-      "amount": 5139307460.52,
-      "turnover_rate": 7.19,
-      "market_time": "2026-11-30T14:51:36+08:00",
+      "price": 25.63,
+      "change_pct": 8.74,
+      "amount": 5337841556.66,
+      "turnover_rate": 7.46,
+      "market_time": "2026-11-30T15:05:45+08:00",
       "data_provenance": {
         "quote_source": "东方财富沪深A股行情",
-        "quote_received_at": "2026-11-30T14:52:14+08:00",
-        "quote_provider_time": "2026-11-30T14:51:36+08:00",
+        "quote_received_at": "2026-11-30T15:05:58+08:00",
+        "quote_provider_time": "2026-11-30T15:05:45+08:00",
         "quote_timestamp_source": "provider",
-        "quote_latency_seconds": 38.34,
+        "quote_latency_seconds": 13.4,
         "daily_source": "原日K回退",
         "minute_source": "原分钟K回退",
-        "detail_received_at": "2026-11-30T14:52:36+08:00",
+        "detail_received_at": "2026-11-30T15:06:33+08:00",
         "daily_provider_time": null,
         "minute_provider_time": null,
         "daily_latency_seconds": null,
@@ -1664,9 +1665,9 @@
           "max": 20,
           "state": "通过",
           "evidence": [
-            "板块中位涨幅 +3.98%｜相对全市场 +1.98pct",
-            "上涨占比 98%｜涨停 9｜样本 47",
-            "盘中连续 17 个节点｜跨日强势 2 个交易日"
+            "板块中位涨幅 +3.92%｜相对全市场 +1.92pct",
+            "上涨占比 98%｜涨停 8｜样本 40",
+            "盘中连续 18 个节点｜跨日强势 2 个交易日"
           ]
         },
         {
@@ -1750,7 +1751,7 @@
             "日K或分钟线使用回退来源"
           ],
           "fallback": true,
-          "max_latency_seconds": 38.34,
+          "max_latency_seconds": 13.4,
           "alignment_seconds": null
         },
         "source_weight": 0.3
@@ -1809,7 +1810,7 @@
         "breakout_reference": 0.0,
         "breakout": 0.01,
         "no_chase_above": 25.91,
-        "invalid_below": 25.45
+        "invalid_below": 25.36
       },
       "execution_data": {
         "ready": false,
@@ -1828,10 +1829,10 @@
         "quality_label": "数据不足",
         "overall_label": "估值合理或指标分化",
         "metrics": {
-          "pe": 19.9,
+          "pe": 19.83,
           "pe_ttm": null,
           "expected_pe": null,
-          "pb": 3.98,
+          "pb": 3.97,
           "ev_ebitda": null,
           "fcf_yield": null,
           "dividend_yield": null,
@@ -1856,7 +1857,7 @@
         "report_period": null,
         "notice_date": null,
         "notice_age_days": null,
-        "valuation_asof": "2026-11-30T14:51:36+08:00",
+        "valuation_asof": "2026-11-30T15:05:45+08:00",
         "source": "东方财富沪深A股行情",
         "source_url": null,
         "message": "已取得部分估值字段，经营质量仍需财务披露数据补充",
@@ -1878,23 +1879,23 @@
       "in_candidate_pool": false
     },
     {
-      "code": "600206",
-      "name": "有研新材",
-      "sector": "半导体",
-      "price": 43.99,
-      "change_pct": 8.4,
-      "amount": 5030303885.0,
-      "turnover_rate": 13.99,
-      "market_time": "2026-11-30T14:51:22+08:00",
+      "code": "000977",
+      "name": "浪潮信息",
+      "sector": "计算机设备",
+      "price": 49.76,
+      "change_pct": 6.3,
+      "amount": 4557304834.96,
+      "turnover_rate": 6.42,
+      "market_time": "2026-11-30T15:05:45+08:00",
       "data_provenance": {
         "quote_source": "东方财富沪深A股行情",
-        "quote_received_at": "2026-11-30T14:52:14+08:00",
-        "quote_provider_time": "2026-11-30T14:51:22+08:00",
+        "quote_received_at": "2026-11-30T15:05:58+08:00",
+        "quote_provider_time": "2026-11-30T15:05:45+08:00",
         "quote_timestamp_source": "provider",
-        "quote_latency_seconds": 52.34,
+        "quote_latency_seconds": 13.4,
         "daily_source": "原日K回退",
         "minute_source": "原分钟K回退",
-        "detail_received_at": "2026-11-30T14:52:36+08:00",
+        "detail_received_at": "2026-11-30T15:06:33+08:00",
         "daily_provider_time": null,
         "minute_provider_time": null,
         "daily_latency_seconds": null,
@@ -1941,9 +1942,9 @@
           "max": 20,
           "state": "通过",
           "evidence": [
-            "板块中位涨幅 +8.68%｜相对全市场 +6.68pct",
-            "上涨占比 97%｜涨停 12｜样本 33",
-            "盘中连续 17 个节点｜跨日强势 2 个交易日"
+            "板块中位涨幅 +4.29%｜相对全市场 +2.29pct",
+            "上涨占比 95%｜涨停 5｜样本 22",
+            "盘中连续 18 个节点｜跨日强势 2 个交易日"
           ]
         },
         {
@@ -2027,7 +2028,7 @@
             "日K或分钟线使用回退来源"
           ],
           "fallback": true,
-          "max_latency_seconds": 52.34,
+          "max_latency_seconds": 13.4,
           "alignment_seconds": null
         },
         "source_weight": 0.3
@@ -2085,8 +2086,8 @@
         "hold_above": 0.0,
         "breakout_reference": 0.0,
         "breakout": 0.01,
-        "no_chase_above": 44.62,
-        "invalid_below": 43.54
+        "no_chase_above": 50.76,
+        "invalid_below": 49.25
       },
       "execution_data": {
         "ready": false,
@@ -2101,14 +2102,14 @@
         "status": "PARTIAL",
         "score": null,
         "score_status": "DATA_INSUFFICIENT",
-        "valuation_label": "相对高估",
+        "valuation_label": "估值合理或指标分化",
         "quality_label": "数据不足",
-        "overall_label": "相对高估",
+        "overall_label": "估值合理或指标分化",
         "metrics": {
-          "pe": 106.08,
+          "pe": 13.94,
           "pe_ttm": null,
           "expected_pe": null,
-          "pb": 8.32,
+          "pb": 2.87,
           "ev_ebitda": null,
           "fcf_yield": null,
           "dividend_yield": null,
@@ -2133,7 +2134,7 @@
         "report_period": null,
         "notice_date": null,
         "notice_age_days": null,
-        "valuation_asof": "2026-11-30T14:51:22+08:00",
+        "valuation_asof": "2026-11-30T15:05:45+08:00",
         "source": "东方财富沪深A股行情",
         "source_url": null,
         "message": "已取得部分估值字段，经营质量仍需财务披露数据补充",
@@ -2158,19 +2159,19 @@
   "candidates": [],
   "analysis": {
     "mode": "规则模板",
-    "summary": "尾盘窗口显示市场处于偏进攻状态。主板上涨2510家、下跌469家，上涨占比84.3%；个股涨跌中位数+2.00%。涨停196家、跌停0家，当前统计成交额1.18万亿元。 连续性已经确认的强势方向为半导体（相对强度+6.68个百分点、上涨占比97%）、通信设备（相对强度+5.16个百分点、上涨占比100%）、元件（相对强度+4.57个百分点、上涨占比97%）。优先观察其中有辨识度且评分通过的核心个股。",
+    "summary": "收盘复盘显示市场处于偏进攻状态。主板上涨2094家、下跌369家，上涨占比85.0%；个股涨跌中位数+2.00%。涨停153家、跌停0家，当前统计成交额1.06万亿元。 连续性已经确认的强势方向为半导体（相对强度+7.11个百分点、上涨占比96%）、通信设备（相对强度+5.27个百分点、上涨占比100%）、元件（相对强度+5.00个百分点、上涨占比97%）。优先观察其中有辨识度且评分通过的核心个股。",
     "sections": [
       {
         "label": "市场环境",
-        "text": "尾盘窗口显示市场处于偏进攻状态。主板上涨2510家、下跌469家，上涨占比84.3%；个股涨跌中位数+2.00%。涨停196家、跌停0家，当前统计成交额1.18万亿元。"
+        "text": "收盘复盘显示市场处于偏进攻状态。主板上涨2094家、下跌369家，上涨占比85.0%；个股涨跌中位数+2.00%。涨停153家、跌停0家，当前统计成交额1.06万亿元。"
       },
       {
         "label": "资金方向",
-        "text": "连续性已经确认的强势方向为半导体（相对强度+6.68个百分点、上涨占比97%）、通信设备（相对强度+5.16个百分点、上涨占比100%）、元件（相对强度+4.57个百分点、上涨占比97%）。优先观察其中有辨识度且评分通过的核心个股。"
+        "text": "连续性已经确认的强势方向为半导体（相对强度+7.11个百分点、上涨占比96%）、通信设备（相对强度+5.27个百分点、上涨占比100%）、元件（相对强度+5.00个百分点、上涨占比97%）。优先观察其中有辨识度且评分通过的核心个股。"
       },
       {
         "label": "策略状态",
-        "text": "普通隔夜通道开启，合格候选0只：等待个股条件共振。热点波段通道开启，合格候选0只：仅评估连续强板块中的核心。"
+        "text": "普通隔夜通道关闭，合格候选0只：仅在尾盘窗口执行。热点波段通道关闭，合格候选0只：当前不在盘中执行窗口。"
       },
       {
         "label": "候选解读",
@@ -2183,13 +2184,13 @@
     ]
   },
   "diagnostics": {
-    "market_rows": 3119,
+    "market_rows": 2588,
     "prefilter": {
-      "input": 3119,
-      "invalid_quote": 65,
-      "liquidity": 1932,
-      "price_move": 217,
-      "passed": 905
+      "input": 2588,
+      "invalid_quote": 57,
+      "liquidity": 1565,
+      "price_move": 173,
+      "passed": 793
     },
     "leader_board": {
       "status": "SUCCESS",
@@ -2198,93 +2199,23 @@
     },
     "sector_continuity": [
       {
-        "sector": "饰品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.645,
+        "sector": "计算机设备",
+        "strong": true,
+        "snapshot_streak": 18,
+        "strong_trade_days": 2,
+        "confirmed_intraday": true,
+        "confirmed_swing": true,
+        "median_pct": 4.295,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "专业工程",
+        "sector": "光伏设备",
         "strong": true,
-        "snapshot_streak": 1,
-        "strong_trade_days": 1,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.555,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "塑料",
-        "strong": true,
-        "snapshot_streak": 15,
+        "snapshot_streak": 9,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 3.755,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "光学光电子",
-        "strong": true,
-        "snapshot_streak": 10,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.22,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "电力",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.58,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "出版",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.77,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "食品加工",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.845,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "化学制品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.355,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "小家电",
-        "strong": true,
-        "snapshot_streak": 3,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.75,
+        "median_pct": 3.13,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2294,77 +2225,57 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.1,
+        "median_pct": 1.385,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "造纸",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.17,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "饮料乳品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.38,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "IT服务Ⅱ",
+        "sector": "半导体",
         "strong": true,
-        "snapshot_streak": 17,
+        "snapshot_streak": 18,
         "strong_trade_days": 2,
         "confirmed_intraday": true,
         "confirmed_swing": true,
-        "median_pct": 3.98,
+        "median_pct": 9.105,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "工程机械",
-        "strong": true,
-        "snapshot_streak": 3,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.6500000000000004,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "电池",
-        "strong": true,
-        "snapshot_streak": 9,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.32,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "金属新材料",
-        "strong": true,
-        "snapshot_streak": 12,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.11,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "医疗器械",
+        "sector": "酒店餐饮",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 0.93,
+        "median_pct": 1.225,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "通用设备",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 4.625,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "家居用品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.15,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "教育",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.4699999999999998,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2374,31 +2285,81 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.37,
+        "median_pct": 1.47,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "照明设备Ⅱ",
+        "sector": "食品加工",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.03,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "汽车零部件",
         "strong": true,
         "snapshot_streak": 15,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 6.085,
+        "median_pct": 3.375,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "半导体",
+        "sector": "文娱用品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.325,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "化学制品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.49,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "环境治理",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.4,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电网设备",
         "strong": true,
-        "snapshot_streak": 17,
+        "snapshot_streak": 18,
         "strong_trade_days": 2,
         "confirmed_intraday": true,
         "confirmed_swing": true,
-        "median_pct": 8.68,
+        "median_pct": 3.09,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "休闲食品",
+        "sector": "元件",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 7.0,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "纺织制造",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
@@ -2408,23 +2369,193 @@
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "汽车零部件",
-        "strong": true,
-        "snapshot_streak": 14,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.33,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "装修建材",
+        "sector": "物流",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.9,
+        "median_pct": 1.24,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "农化制品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.865,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电力",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.53,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "个护用品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.0,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "塑料",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.8449999999999998,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "造纸",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.81,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "玻璃玻纤",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.33,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "服装家纺",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.8,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "轨交设备Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.33,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "出版",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.72,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "中药Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.635,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "特钢Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.66,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "工业金属",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.115,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "软件开发",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.455,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电机Ⅱ",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.795,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "医疗器械",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.9,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "风电设备",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.455,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "金属新材料",
+        "strong": true,
+        "snapshot_streak": 13,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 4.1850000000000005,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "专用设备",
+        "strong": true,
+        "snapshot_streak": 15,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.33,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2438,23 +2569,183 @@
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "文娱用品",
+        "sector": "医药商业",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 2.215,
+        "median_pct": 0.74,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "轨交设备Ⅱ",
+        "sector": "化学原料",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.435,
+        "median_pct": 1.34,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "其他电子Ⅱ",
+        "strong": true,
+        "snapshot_streak": 18,
+        "strong_trade_days": 2,
+        "confirmed_intraday": true,
+        "confirmed_swing": true,
+        "median_pct": 5.244999999999999,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电子化学品Ⅱ",
+        "strong": true,
+        "snapshot_streak": 17,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 6.285,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "专业工程",
+        "strong": true,
+        "snapshot_streak": 2,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 2.64,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "白酒Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.53,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "IT服务Ⅱ",
+        "strong": true,
+        "snapshot_streak": 18,
+        "strong_trade_days": 2,
+        "confirmed_intraday": true,
+        "confirmed_swing": true,
+        "median_pct": 3.915,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "水泥",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.565,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "工程咨询服务Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.365,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电池",
+        "strong": true,
+        "snapshot_streak": 10,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.79,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "饰品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.8200000000000001,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "光学光电子",
+        "strong": true,
+        "snapshot_streak": 11,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.13,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "小家电",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.02,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "饮料乳品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.65,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "工程机械",
+        "strong": true,
+        "snapshot_streak": 4,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 2.66,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "照明设备Ⅱ",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.75,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "休闲食品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.89,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "装修建材",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.11,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2464,97 +2755,37 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 0.9450000000000001,
+        "median_pct": 1.11,
         "last_trade_date": "2026-11-30"
       },
       {
         "sector": "自动化设备",
         "strong": true,
-        "snapshot_streak": 17,
+        "snapshot_streak": 18,
         "strong_trade_days": 2,
         "confirmed_intraday": true,
         "confirmed_swing": true,
-        "median_pct": 5.96,
+        "median_pct": 5.67,
         "last_trade_date": "2026-11-30"
       },
       {
         "sector": "装修装饰Ⅱ",
         "strong": true,
-        "snapshot_streak": 10,
+        "snapshot_streak": 11,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 2.52,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "专用设备",
-        "strong": true,
-        "snapshot_streak": 14,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.1550000000000002,
+        "median_pct": 2.985,
         "last_trade_date": "2026-11-30"
       },
       {
         "sector": "消费电子",
         "strong": true,
-        "snapshot_streak": 11,
+        "snapshot_streak": 12,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 3.63,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "家居用品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.71,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "医药商业",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.78,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "元件",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 6.57,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "电网设备",
-        "strong": true,
-        "snapshot_streak": 17,
-        "strong_trade_days": 2,
-        "confirmed_intraday": true,
-        "confirmed_swing": true,
-        "median_pct": 3.0949999999999998,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "工业金属",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.2650000000000001,
+        "median_pct": 3.76,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2564,17 +2795,7 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.9,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "纺织制造",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.7999999999999998,
+        "median_pct": 2.31,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2584,7 +2805,7 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.05,
+        "median_pct": 1.26,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2594,17 +2815,17 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 2.4,
+        "median_pct": 1.95,
         "last_trade_date": "2026-11-30"
       },
       {
         "sector": "广告营销",
         "strong": true,
-        "snapshot_streak": 4,
+        "snapshot_streak": 5,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 2.91,
+        "median_pct": 2.98,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -2618,473 +2839,23 @@
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "服装家纺",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.58,
-        "last_trade_date": "2026-11-30"
-      },
-      {
         "sector": "互联网电商",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.12,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "航空装备Ⅱ",
-        "strong": true,
-        "snapshot_streak": 4,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.1100000000000003,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "水泥",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.5150000000000001,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "计算机设备",
-        "strong": true,
-        "snapshot_streak": 17,
-        "strong_trade_days": 2,
-        "confirmed_intraday": true,
-        "confirmed_swing": true,
-        "median_pct": 4.7,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "光伏设备",
-        "strong": true,
-        "snapshot_streak": 8,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.41,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "酒店餐饮",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.09,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "通用设备",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.6,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "教育",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.695,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "非金属材料Ⅱ",
-        "strong": true,
-        "snapshot_streak": 2,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.28,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "环境治理",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.415,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "物流",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.44,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "农化制品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.835,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "个护用品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.6,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "玻璃玻纤",
-        "strong": true,
-        "snapshot_streak": 8,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.28,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "中药Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.28500000000000003,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "特钢Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.42000000000000004,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "软件开发",
         "strong": true,
         "snapshot_streak": 1,
         "strong_trade_days": 1,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 2.575,
+        "median_pct": 2.6,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "电机Ⅱ",
+        "sector": "航空装备Ⅱ",
         "strong": true,
-        "snapshot_streak": 15,
+        "snapshot_streak": 5,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 4.69,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "风电设备",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.475,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "化妆品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.8799999999999999,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "化学原料",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.31,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "其他电子Ⅱ",
-        "strong": true,
-        "snapshot_streak": 17,
-        "strong_trade_days": 2,
-        "confirmed_intraday": true,
-        "confirmed_swing": true,
-        "median_pct": 5.165,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "电子化学品Ⅱ",
-        "strong": true,
-        "snapshot_streak": 16,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 6.3149999999999995,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "白酒Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.59,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "工程咨询服务Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.39,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "数字媒体",
-        "strong": true,
-        "snapshot_streak": 10,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 5.83,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "航空机场",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.69,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "医疗服务",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.525,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "通信服务",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.5250000000000004,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "普钢",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.525,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "通信设备",
-        "strong": true,
-        "snapshot_streak": 17,
-        "strong_trade_days": 2,
-        "confirmed_intraday": true,
-        "confirmed_swing": true,
-        "median_pct": 7.16,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "能源金属",
-        "strong": true,
-        "snapshot_streak": 4,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.87,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "炼化及贸易",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.3849999999999998,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "摩托车及其他",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.34,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "非白酒",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.315,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "调味发酵品Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.725,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "油服工程",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.605,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "家电零部件Ⅱ",
-        "strong": true,
-        "snapshot_streak": 16,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.94,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "影视院线",
-        "strong": true,
-        "snapshot_streak": 15,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 5.135,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "军工电子Ⅱ",
-        "strong": true,
-        "snapshot_streak": 16,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.25,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "包装印刷",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.165,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "饲料",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.635,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "生物制品",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.05,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "动物保健Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.39,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "航运港口",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.065,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "厨卫电器",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.7749999999999999,
+        "median_pct": 3.01,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -3094,17 +2865,57 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.33,
+        "median_pct": 1.5150000000000001,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "包装印刷",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.845,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "摩托车及其他",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.05,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "医疗服务",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 2.165,
         "last_trade_date": "2026-11-30"
       },
       {
         "sector": "游戏Ⅱ",
         "strong": true,
-        "snapshot_streak": 3,
+        "snapshot_streak": 4,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 2.87,
+        "median_pct": 2.82,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "通信设备",
+        "strong": true,
+        "snapshot_streak": 18,
+        "strong_trade_days": 2,
+        "confirmed_intraday": true,
+        "confirmed_swing": true,
+        "median_pct": 7.27,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -3114,7 +2925,17 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.92,
+        "median_pct": 2.165,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "能源金属",
+        "strong": true,
+        "snapshot_streak": 5,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 2.79,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -3124,231 +2945,11 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 1.79,
+        "median_pct": 1.975,
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "种植业",
-        "strong": true,
-        "snapshot_streak": 8,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.58,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "环保设备Ⅱ",
-        "strong": true,
-        "snapshot_streak": 7,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.915,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "银行Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -1.075,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "多元金融",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.0,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "航海装备Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.85,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "贸易Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.69,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "铁路公路",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.94,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "证券Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.2,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "小金属",
-        "strong": true,
-        "snapshot_streak": 9,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.22,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "电视广播Ⅱ",
-        "strong": true,
-        "snapshot_streak": 5,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.5599999999999996,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "煤炭开采",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.9550000000000001,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "房屋建设Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.15,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "其他电源设备Ⅱ",
-        "strong": true,
-        "snapshot_streak": 16,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 2.87,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "航天装备Ⅱ",
-        "strong": true,
-        "snapshot_streak": 7,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.08,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "乘用车",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.41000000000000003,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "保险Ⅱ",
-        "strong": true,
-        "snapshot_streak": 16,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 4.35,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "地面兵装Ⅱ",
-        "strong": true,
-        "snapshot_streak": 7,
-        "strong_trade_days": 1,
-        "confirmed_intraday": true,
-        "confirmed_swing": false,
-        "median_pct": 3.15,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "房地产开发",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.77,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "冶钢原料",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.4,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "贵金属",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 1.12,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "焦炭Ⅱ",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": -0.33,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "白色家电",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 0.685,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "综合Ⅱ",
+        "sector": "厨卫电器",
         "strong": false,
         "snapshot_streak": 0,
         "strong_trade_days": 0,
@@ -3358,13 +2959,353 @@
         "last_trade_date": "2026-11-30"
       },
       {
-        "sector": "黑色家电",
+        "sector": "饲料",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.0150000000000001,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "炼化及贸易",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.885,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "种植业",
         "strong": true,
-        "snapshot_streak": 7,
+        "snapshot_streak": 9,
         "strong_trade_days": 1,
         "confirmed_intraday": true,
         "confirmed_swing": false,
-        "median_pct": 3.875,
+        "median_pct": 2.5549999999999997,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "环保设备Ⅱ",
+        "strong": true,
+        "snapshot_streak": 8,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.0549999999999997,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "银行Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": -0.63,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "通信服务",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.79,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "调味发酵品Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.9099999999999999,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "证券Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": -0.29,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "航运港口",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.115,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "小金属",
+        "strong": true,
+        "snapshot_streak": 10,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 4.66,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "家电零部件Ⅱ",
+        "strong": true,
+        "snapshot_streak": 17,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.56,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "电视广播Ⅱ",
+        "strong": true,
+        "snapshot_streak": 6,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 2.885,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "煤炭开采",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": -0.85,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "多元金融",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.36,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "影视院线",
+        "strong": true,
+        "snapshot_streak": 16,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 5.32,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "生物制品",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.45,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "贸易Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.72,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "铁路公路",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": -0.75,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "油服工程",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": -0.565,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "房屋建设Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.48000000000000004,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "其他电源设备Ⅱ",
+        "strong": true,
+        "snapshot_streak": 17,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.69,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "普钢",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.8,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "乘用车",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.48,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "保险Ⅱ",
+        "strong": true,
+        "snapshot_streak": 17,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 4.26,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "地面兵装Ⅱ",
+        "strong": true,
+        "snapshot_streak": 8,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 2.855,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "房地产开发",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.025,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "非白酒",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.57,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "冶钢原料",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.87,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "航空机场",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.72,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "贵金属",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.2,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "焦炭Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.0,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "军工电子Ⅱ",
+        "strong": true,
+        "snapshot_streak": 17,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.23,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "白色家电",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 0.79,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "综合Ⅱ",
+        "strong": false,
+        "snapshot_streak": 0,
+        "strong_trade_days": 0,
+        "confirmed_intraday": false,
+        "confirmed_swing": false,
+        "median_pct": 1.2650000000000001,
+        "last_trade_date": "2026-11-30"
+      },
+      {
+        "sector": "黑色家电",
+        "strong": true,
+        "snapshot_streak": 8,
+        "strong_trade_days": 1,
+        "confirmed_intraday": true,
+        "confirmed_swing": false,
+        "median_pct": 3.77,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -3374,7 +3315,7 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 0.7,
+        "median_pct": 1.33,
         "last_trade_date": "2026-11-30"
       },
       {
@@ -3384,17 +3325,7 @@
         "strong_trade_days": 0,
         "confirmed_intraday": false,
         "confirmed_swing": false,
-        "median_pct": 0.935,
-        "last_trade_date": "2026-11-30"
-      },
-      {
-        "sector": "渔业",
-        "strong": false,
-        "snapshot_streak": 0,
-        "strong_trade_days": 0,
-        "confirmed_intraday": false,
-        "confirmed_swing": false,
-        "median_pct": 2.02,
+        "median_pct": 0.995,
         "last_trade_date": "2026-11-30"
       }
     ],
@@ -3423,16 +3354,16 @@
     "announcement_sources": {
       "000938": "巨潮资讯正式公告",
       "603083": "巨潮资讯正式公告",
-      "600522": "巨潮资讯正式公告",
-      "600206": "巨潮资讯正式公告",
       "000977": "巨潮资讯正式公告",
-      "600460": "巨潮资讯正式公告",
+      "002185": "巨潮资讯正式公告",
+      "603118": "巨潮资讯正式公告",
       "002491": "巨潮资讯正式公告",
-      "003040": "巨潮资讯正式公告",
       "603005": "巨潮资讯正式公告",
       "605111": "巨潮资讯正式公告",
-      "603666": "巨潮资讯正式公告",
-      "002185": "巨潮资讯正式公告"
+      "002463": "巨潮资讯正式公告",
+      "002050": "巨潮资讯正式公告",
+      "002579": "巨潮资讯正式公告",
+      "002077": "巨潮资讯正式公告"
     },
     "announcement_attempt_errors": {},
     "announcement_errors": {},
@@ -3453,7 +3384,7 @@
       "fallback_quote_count": 36,
       "fallback_detail_count": 36,
       "requested_count": 36,
-      "received_at": "2026-11-30T14:52:36+08:00",
+      "received_at": "2026-11-30T15:06:33+08:00",
       "provider_time_min": null,
       "provider_time_max": null,
       "timestamp_source_counts": {
@@ -3468,18 +3399,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "600206",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3490,18 +3410,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "000636",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3512,29 +3421,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "600522",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "002428",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3545,7 +3432,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3556,7 +3443,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3567,18 +3454,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603466",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3589,7 +3465,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3600,73 +3476,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603533",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "000977",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603228",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "000938",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "003040",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603920",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3677,51 +3487,18 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
         },
         {
-          "code": "603936",
+          "code": "000938",
           "quote_source": "fallback",
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603459",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "600261",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "605488",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3732,40 +3509,18 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
         },
         {
-          "code": "600460",
+          "code": "000977",
           "quote_source": "fallback",
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "600172",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603666",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3776,51 +3531,29 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
         },
         {
-          "code": "002741",
+          "code": "603936",
           "quote_source": "fallback",
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
         },
         {
-          "code": "002579",
+          "code": "603920",
           "quote_source": "fallback",
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603005",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
-          "source_latency_seconds": null,
-          "timestamp_source": "fallback_or_missing",
-          "fallback": true
-        },
-        {
-          "code": "603931",
-          "quote_source": "fallback",
-          "daily_source": "fallback",
-          "minute_source": "fallback",
-          "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3831,7 +3564,95 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "600172",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "603459",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002579",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "605488",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002122",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "603005",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002741",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "603931",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3842,7 +3663,7 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3853,7 +3674,117 @@
           "daily_source": "fallback",
           "minute_source": "fallback",
           "provider_time": null,
-          "received_at": "2026-11-30T14:52:36+08:00",
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "001330",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002913",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002843",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002343",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002131",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002077",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002050",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "603118",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "002685",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
+          "source_latency_seconds": null,
+          "timestamp_source": "fallback_or_missing",
+          "fallback": true
+        },
+        {
+          "code": "603002",
+          "quote_source": "fallback",
+          "daily_source": "fallback",
+          "minute_source": "fallback",
+          "provider_time": null,
+          "received_at": "2026-11-30T15:06:33+08:00",
           "source_latency_seconds": null,
           "timestamp_source": "fallback_or_missing",
           "fallback": true
@@ -3862,7 +3793,7 @@
     },
     "source_trace": {
       "universe_quote_sources": {
-        "东方财富沪深A股行情": 3119
+        "东方财富沪深A股行情": 2588
       },
       "quote_sources": {
         "东方财富沪深A股行情": 36
@@ -3870,10 +3801,10 @@
       "quote_timestamp_sources": {
         "provider": 36
       },
-      "quote_received_at": "2026-11-30T14:52:14+08:00",
-      "quote_provider_time_min": "2026-11-30T14:51:10+08:00",
-      "quote_provider_time_max": "2026-11-30T14:51:36+08:00",
-      "quote_latency_seconds_max": 64.34,
+      "quote_received_at": "2026-11-30T15:05:58+08:00",
+      "quote_provider_time_min": "2026-11-30T15:05:29+08:00",
+      "quote_provider_time_max": "2026-11-30T15:05:48+08:00",
+      "quote_latency_seconds_max": 29.4,
       "detail_sources": {
         "原分钟K回退": 36
       },
@@ -3883,37 +3814,37 @@
       "detail_latency_seconds_max": null,
       "tdxaidata": {
         "status": "PRIMARY_WITH_FALLBACK",
-        "received_at": "2026-11-30T14:52:36+08:00",
+        "received_at": "2026-11-30T15:06:33+08:00",
         "provider_time_min": null,
         "provider_time_max": null
       }
     },
     "intraday_history_saved": true,
     "research_snapshot_saved": true,
-    "research_outcome_files_updated": 45,
-    "research_snapshot_path": "research/2026-11-30/scheduled-1450.json"
+    "research_outcome_files_updated": 52,
+    "research_snapshot_path": "research/2026-11-30/scheduled-1505.json"
   },
   "sources": [
     {
       "source": "东方财富沪深A股行情",
       "source_url": "https://push2.eastmoney.com/api/qt/clist/get",
       "declared_rows": 5565,
-      "received_rows": 5265,
-      "mainboard_rows": 3119,
-      "coverage": 0.9460916442048517,
+      "received_rows": 4765,
+      "mainboard_rows": 2588,
+      "coverage": 0.8562443845462714,
       "minimum_coverage": 0.85,
-      "failed_pages": 3,
-      "request_started_at": "2026-11-30T14:50:57+08:00",
-      "received_at": "2026-11-30T14:52:14+08:00",
+      "failed_pages": 8,
+      "request_started_at": "2026-11-30T15:05:43+08:00",
+      "received_at": "2026-11-30T15:05:58+08:00",
       "provider_time_min": "2026-11-30T08:00:00+08:00",
-      "provider_time_max": "2026-11-30T14:51:36+08:00"
+      "provider_time_max": "2026-11-30T15:05:50+08:00"
     },
     {
       "source": "通达信TdxAiData（主源·主源部分回退）",
       "source_url": "https://help.tdx.com.cn/quant/docs/markdown/mindoc-1hjbgqpdhv114.html",
       "status": "PRIMARY_WITH_FALLBACK",
       "mode": "primary",
-      "received_at": "2026-11-30T14:52:36+08:00",
+      "received_at": "2026-11-30T15:06:33+08:00",
       "provider_time_min": null,
       "provider_time_max": null,
       "primary_quote_count": 0,
